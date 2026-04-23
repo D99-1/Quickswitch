@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>QuickSwitch</title>
+  <link rel="stylesheet" href="popup.css">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600&family=Newsreader:wght@500;600&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header>
+      <div class="brand">
+        <span class="material-symbols-outlined logo-icon">swap_horiz</span>
+        <span class="wordmark">QuickSwitch</span>
+      </div>
+      <div class="site-selector" id="current-site-badge">
+        <span class="site-domain" id="display-domain">...</span>
+        <span class="material-symbols-outlined chevron">expand_more</span>
+        <div class="site-dropdown" id="site-dropdown">
+          <!-- Dropdown items will be injected here -->
+        </div>
+      </div>
+    </header>
+
+    <!-- Content -->
+    <main id="main-content">
+      <!-- Active Section -->
+      <section class="profile-section" id="active-section">
+        <h2 class="section-label">ACTIVE</h2>
+        <div id="active-profile-container">
+          <!-- Active profile card will be injected here -->
+          <div class="empty-state">No active session detected</div>
+        </div>
+      </section>
+
+      <div class="divider"></div>
+
+      <!-- Saved Section -->
+      <section class="profile-section" id="saved-section">
+        <h2 class="section-label">SAVED</h2>
+        <div id="saved-profiles-list">
+          <!-- Saved profile cards will be injected here -->
+        </div>
+
+        <!-- Add Account Button -->
+        <button id="add-account-btn" class="add-btn">
+          <span class="material-symbols-outlined">add</span>
+          <span>Add account</span>
+        </button>
+
+        <!-- Add Profile Form (Initially hidden) -->
+        <div id="add-profile-form" class="profile-form hidden">
+          <input type="text" id="new-profile-name" placeholder="Profile Name">
+          <input type="email" id="new-profile-email" placeholder="Email (optional)">
+          <div class="form-actions">
+            <button id="cancel-add-btn" class="btn-secondary">Cancel</button>
+            <button id="save-profile-btn" class="btn-primary">Save</button>
+          </div>
+        </div>
+      </section>
+
+      <div id="error-message" class="error-container hidden"></div>
+      <div id="not-supported" class="empty-state-full hidden">
+        <p>Site not supported</p>
+        <a href="https://claude.ai" target="_blank" class="link-btn">Go to Claude</a>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <div class="site-rail" id="site-rail">
+        <!-- Site pills will be injected here -->
+      </div>
+    </footer>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

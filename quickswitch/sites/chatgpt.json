@@ -1,0 +1,17 @@
+{
+  "id": "chatgpt",
+  "name": "ChatGPT",
+  "domain": "chatgpt.com",
+  "domains": ["chatgpt.com"],
+  "loginUrl": "https://chatgpt.com/auth/login",
+  "capture": {
+    "cookies": "*",
+    "localStorage": []
+  },
+  "hooks": {
+    "postRestore": "reload"
+  },
+  "detection": {
+    "loggedInSelector": "[data-testid='profile-button']"
+  }
+}

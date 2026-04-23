@@ -1,0 +1,17 @@
+{
+  "id": "gemini",
+  "name": "Gemini",
+  "domain": "gemini.google.com",
+  "domains": ["gemini.google.com"],
+  "loginUrl": "https://gemini.google.com/",
+  "capture": {
+    "cookies": "*",
+    "localStorage": []
+  },
+  "hooks": {
+    "postRestore": "reload"
+  },
+  "detection": {
+    "loggedInSelector": "a[href*='accounts.google.com/SignOut']"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "claude",
+  "name": "Claude",
+  "domain": "claude.ai",
+  "domains": ["claude.ai"],
+  "loginUrl": "https://claude.ai/login",
+  "capture": {
+    "cookies": "*",
+    "localStorage": []
+  },
+  "hooks": {
+    "postRestore": "reload"
+  },
+  "detection": {
+    "loggedInSelector": "[data-testid='user-menu']"
+  }
+}

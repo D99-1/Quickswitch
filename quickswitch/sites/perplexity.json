@@ -1,0 +1,17 @@
+{
+  "id": "perplexity",
+  "name": "Perplexity",
+  "domain": "perplexity.ai",
+  "domains": ["perplexity.ai"],
+  "loginUrl": "https://www.perplexity.ai/",
+  "capture": {
+    "cookies": "*",
+    "localStorage": []
+  },
+  "hooks": {
+    "postRestore": "reload"
+  },
+  "detection": {
+    "loggedInSelector": "[data-testid='user-settings-button']"
+  }
+}
